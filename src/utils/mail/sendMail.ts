@@ -2,7 +2,7 @@ import nodemailer from "nodemailer";
 import { NODEMAILER_HOST, NODEMAILER_SERVICE, NODEMAILER_TRANSPORTER_EMAIL, NODEMAILER_TRANSPORTER_PASSWORD } from "../../config";
 
 export function sendEmail(email: string, text: string, html: string): Promise<boolean> {
-    console.log(NODEMAILER_TRANSPORTER_PASSWORD, NODEMAILER_TRANSPORTER_EMAIL, NODEMAILER_HOST);
+
     const transporter = nodemailer.createTransport({
         service: `${NODEMAILER_SERVICE}`,
         auth: {

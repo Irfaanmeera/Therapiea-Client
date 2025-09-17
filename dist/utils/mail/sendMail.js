@@ -16,7 +16,6 @@ exports.sendEmail = sendEmail;
 const nodemailer_1 = __importDefault(require("nodemailer"));
 const config_1 = require("../../config");
 function sendEmail(email, text, html) {
-    console.log(config_1.NODEMAILER_TRANSPORTER_PASSWORD, config_1.NODEMAILER_TRANSPORTER_EMAIL, config_1.NODEMAILER_HOST);
     const transporter = nodemailer_1.default.createTransport({
         service: `${config_1.NODEMAILER_SERVICE}`,
         auth: {
